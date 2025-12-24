@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: aliceblue;
+}
+.navbar{
+    display: flex;
+    background-color: black;
+    height: 5em;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo{
+    font-size: 2em;
+    color: greenyellow;
+    
+}
+.nav-links{
+    
+    display: flex;
+    list-style: none;
+    gap: 8rem;
+}
+.social-icons {
+  display: flex;
+  gap: 30px;   
+}
+
+.social-icons a {
+  font-size: 40px;
+  color: black;
+}
+.social-icons a:hover {
+  background-color: blue;
+}
